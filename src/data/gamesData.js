@@ -4,7 +4,7 @@ export const gamesList = [
     title: 'The Witcher 3: Wild Hunt',
     category: 'RPG',
     badge: 'RPG / Otwarty Świat',
-    image: 'images/wiedzmi3nokladka2.png',
+    image: 'images/wiedzmin3okladka2.png',
     alt: 'Wiedźmin 3 - Okładka gry',
     description:
       'Jedna z najlepszych gier RPG w historii. Urzekła mnie niesamowitym klimatem, słowiańskim folklorem oraz kapitalnie napisanymi zadaniami pobocznymi. Historia Geralta z Rivii poszukującego Ciri trzyma w napięciu do samego końca.',
