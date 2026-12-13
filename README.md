@@ -1,16 +1,25 @@
-# React + Vite
+# AltFCztery (React + Vite) - Moje Ulubione Gry Komputerowe
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplikacja internetowa będąca migracją wcześniejszego statycznego portalu do biblioteki **React** z wykorzystaniem narzędzia **Vite** oraz automatycznym wdrażaniem (CI/CD) przez **GitHub Actions** na **GitHub Pages**.
 
-Currently, two official plugins are available:
+## 🛠️ Wykorzystane technologie
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React (JSX) & Vite** – podział interfejsu na 8 niezależnych komponentów (`Header`, `Hero`, `GamesSection`, `GameCard`, `Gallery`, `FaqSection`, `ContactForm`, `Footer`), przekazywanie danych przez `props` oraz zarządzanie stanem (`useState`, `useEffect`).
+- **CSS3** – responsywne układy Flexbox oraz CSS Grid, zmienne CSS (`:root`), obsługa motywu jasnego i ciemnego.
+- **GitHub Actions & GitHub Pages** – automatyczne budowanie i publikacja aplikacji po każdym wypchnięciu zmian na gałąź `main`.
 
-## React Compiler
+## ⚡ Funkcjonalności aplikacji
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Wyszukiwarka i filtrowanie gier (nowa funkcjonalność w React):** Dynamiczne filtrowanie listy gier po gatunku (RPG, Wyścigi, Horror, Akcja, MOBA) oraz wyszukiwanie po nazwie w czasie rzeczywistym (`useState`).
+2. **Przełącznik motywu (Dark / Light Mode):** Zapisywanie preferencji w `localStorage`.
+3. **Galeria zrzutów ekranu (Lightbox Modal):** Podgląd zdjęć na pełnym ekranie po kliknięciu miniatury.
+4. **Rozwijana sekcja FAQ (Akordeon):** Interaktywne rozwijanie odpowiedzi na pytania.
+5. **Walidacja formularza kontaktowego:** Sprawdzanie poprawności danych i wyświetlanie komunikatów błędów.
+6. **Menu mobilne (Hamburger) oraz przycisk powrotu na górę (Scroll-to-top).**
 
-## Expanding the Oxlint configuration
+## 💻 Instrukcja uruchomienia projektu lokalnie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Sklonuj repozytorium:
+   ```bash
+   git clone [https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react.git](https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react.git)
+   ```
