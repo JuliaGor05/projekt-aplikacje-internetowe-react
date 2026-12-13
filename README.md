@@ -20,6 +20,25 @@ Aplikacja internetowa będąca migracją wcześniejszego statycznego portalu do 
 ## 💻 Instrukcja uruchomienia projektu lokalnie
 
 1. Sklonuj repozytorium:
-   ```bash
-   git clone [https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react.git](https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react.git)
-   ```
+
+```bash
+git clone https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react.git
+```
+
+2. Wejdź do katalogu projektu i zainstaluj zależności:
+
+```bash
+cd projekt-aplikacje-internetowe-react
+npm install
+```
+
+3. Uruchom serwer deweloperski:
+
+```bash
+npm run dev
+```
+
+## 🔗 Linki do projektu
+
+- **Repozytorium GitHub:** https://github.com/JuliaGor05/projekt-aplikacje-internetowe-react
+- **Opublikowana strona (GitHub Pages):** https://juliagor05.github.io/projekt-aplikacje-internetowe-react/
